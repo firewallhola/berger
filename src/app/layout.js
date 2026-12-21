@@ -14,12 +14,12 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  metadataBase: new URL("https://mymartinsbenefits.com/"),
+  metadataBase: new URL("https://digitalallght.com/"),
   verification: {
   google: "ZVxknKzLE0r7XA1U3HmYjlZo4cjUsczwF69VKbQNBUo",
 },
 
-  title: "login - martinmarietta",
+  title: "login - schlumberger",
   description: "Your Benefits Resource - - Greeting Page",
 
   icons: {
@@ -29,12 +29,12 @@ export const metadata = {
   },
 
   keywords: [
-    "mymartin benefits",
+    "schlumberger benefits",
     "employee benefits",
     "benefits portal",
     "employee portal",
     "mymartin ",
-    "digital alight",
+    "schlumberger alight",
   ],
 
   authors: [{ name: "Your Benefits Resource - - Greeting Page" }],
@@ -63,7 +63,7 @@ export const metadata = {
   openGraph: {
     title: "Your Benefits Resource - - Greeting Page",
     description: "Your Benefits Resource - - Greeting Page",
-    url: "https://mymartinsbenefits.com/",
+    url: "https://digitalallght.com/",
     siteName: "Your Benefits Resource - - Greeting Page",
     locale: "en_US",
     type: "website",

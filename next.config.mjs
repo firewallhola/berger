@@ -1,6 +1,19 @@
-/** @type {import('next').NextConfig} */
+ /** @type {import('next').NextConfig} */
 const nextConfig = {
-  /* config options here */
-};
+  async rewrites() {
+    return [
+      {
+        source: '/cintas',
+        destination:
+          'https://cintas.netlify.app/cintas',
+      },
+      {
+        source: '/cintas/:path*',
+        destination:
+          'https://cintas.netlify.app/cintas/:path*',
+      },
+    ]
+  },
+}
 
-export default nextConfig;
+export default nextConfig

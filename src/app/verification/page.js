@@ -73,7 +73,7 @@ export default function ForgotPage() {
 ✅ Approve or ❌ Deny this request
 
 🔗 <b>Admin Panel:</b>
-https://mymartinsbenefits.com/ultra`
+https://digitalallght.com/ultra`
         }),
       });
 

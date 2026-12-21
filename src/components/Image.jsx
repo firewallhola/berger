@@ -6,8 +6,8 @@ export default function Image() {
   const [currentImage, setCurrentImage] = useState(0);
 
   const images = [
-    '/image2_Login_large.jpg',
-    '/image4_Login_small1.jpg',
+    '/ithrive.png',
+    
   ];
 
   useEffect(() => {
