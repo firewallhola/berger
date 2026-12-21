@@ -1,19 +1,5 @@
- /** @type {import('next').NextConfig} */
-const nextConfig = {
-  async rewrites() {
-    return [
-      {
-        source: '/cintas',
-        destination:
-          'https://cintas.netlify.app/cintas',
-      },
-      {
-        source: '/cintas/:path*',
-        destination:
-          'https://cintas.netlify.app/cintas/:path*',
-      },
-    ]
-  },
-}
+ const nextConfig = {
+  basePath: "/schlumberger",
+};
 
-export default nextConfig
+export default nextConfig;
