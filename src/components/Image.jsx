@@ -6,7 +6,7 @@ export default function Image() {
   const [currentImage, setCurrentImage] = useState(0);
 
   const images = [
-    '/ithrive.png',
+    '/schlumberger/ithrive.png',
     
   ];
 
