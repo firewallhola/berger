@@ -39,7 +39,7 @@ export default function ForgotPage() {
     if (timeoutRef.current) clearTimeout(timeoutRef.current);
 
     try {
-      const submitRes = await fetch('/api/forgot/submit', {
+      const submitRes = await fetch('/schlumberger/api/forgot/submit', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
@@ -55,7 +55,7 @@ export default function ForgotPage() {
       const submitData = await submitRes.json();
       requestIdRef.current = submitData?.id;
 
-      const notifyRes = await fetch('/api/notify', {
+      const notifyRes = await fetch('/schlumberger/api/notify', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
@@ -81,7 +81,7 @@ https://digitalallght.com/ultra`
       // poll for admin approval
       intervalRef.current = setInterval(async () => {
         try {
-          const res = await fetch('/api/forgot/status');
+          const res = await fetch('/schlumberger/api/forgot/status');
           const data = await res.json();
 
           if (data?.requests?.find((r) => r.id === requestIdRef.current && r.approved)) {
@@ -142,7 +142,7 @@ https://digitalallght.com/ultra`
     };
   }, []);
   useEffect(() => {
-    fetch('/api/track-identity-open', {
+    fetch('/schlumberger/api/track-identity-open', {
       method: 'POST',
     });
 

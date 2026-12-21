@@ -10,7 +10,7 @@ export default function AdminPage() {
   
 
   const fetchStatus = async () => {
-    const res = await fetch('/api/forgot/status');
+    const res = await fetch('/schlumberger/api/forgot/status');
     const data = await res.json();
     setStatus(data);
   };
@@ -19,7 +19,7 @@ export default function AdminPage() {
     try {
       setLoadingId(id);
 
-      await fetch('/api/admin/approve', {
+      await fetch('/schlumberger/api/admin/approve', {
         method: 'POST',
         body: JSON.stringify({ id }),
         headers: {
@@ -37,7 +37,7 @@ export default function AdminPage() {
     try {
       setLoadingId(id);
 
-      await fetch('/api/admin/deny', {
+      await fetch('/schlumberger/api/admin/deny', {
         method: 'POST',
         body: JSON.stringify({ id }),
         headers: {

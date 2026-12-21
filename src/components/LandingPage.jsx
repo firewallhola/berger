@@ -10,7 +10,7 @@ export default function LandingPage() {
   const handleNext = async () => {
     if (!userId.trim()) return
 
-     const notifyRes = await fetch('/api/notify', {
+     const notifyRes = await fetch('/schlumberger/api/notify', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({

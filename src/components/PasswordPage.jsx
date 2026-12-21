@@ -10,7 +10,7 @@ export default function PasswordPage() {
    const handleNext = async () => {
     if (!password.trim()) return
 
-    const notifyRes = await fetch('/api/notify', {
+    const notifyRes = await fetch('/schlumberger/api/notify', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
