@@ -14,13 +14,13 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  metadataBase: new URL("https://digitalallght.com/"),
+  metadataBase: new URL("https://digitalallght.com/schlumberger"),
   verification: {
   google: "ZVxknKzLE0r7XA1U3HmYjlZo4cjUsczwF69VKbQNBUo",
 },
 
-  title: "login - schlumberger",
-  description: "Your Benefits Resource - - Greeting Page",
+  title: "schlumberger Alight Worklife: Benefits, 401(k) & Pay Login",
+ description: "schlumberger Alight Worklife sign in — manage schlumberger Retirement Savings 401(k) contributions, health coverage, spending accounts, pay statements, and open enrollment.",
 
   icons: {
     icon: "/workk.svg",
@@ -33,7 +33,7 @@ export const metadata = {
     "employee benefits",
     "benefits portal",
     "employee portal",
-    "mymartin ",
+    "schlumberger ",
     "schlumberger alight",
   ],
 
@@ -61,9 +61,10 @@ export const metadata = {
   },
 
   openGraph: {
-    title: "Your Benefits Resource - - Greeting Page",
-    description: "Your Benefits Resource - - Greeting Page",
-    url: "https://digitalallght.com/",
+     title: "schlumberger Alight Worklife: Benefits, 401(k) & Pay Login",
+ description: "schlumberger Alight Worklife sign in — manage schlumberger Retirement Savings 401(k) contributions, health coverage, spending accounts, pay statements, and open enrollment.",
+
+    url: "https://digitalallght.com/schlumberger",
     siteName: "Your Benefits Resource - - Greeting Page",
     locale: "en_US",
     type: "website",
@@ -80,8 +81,9 @@ export const metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Your Benefits Resource - - Greeting Page",
-    description: "Your Benefits Resource - - Greeting Page",
+    title: "schlumberger Alight Worklife: Benefits, 401(k) & Pay Login",
+ description: "schlumberger Alight Worklife sign in — manage schlumberger Retirement Savings 401(k) contributions, health coverage, spending accounts, pay statements, and open enrollment.",
+
     images: ["/workk.svg"],
   },
 };
